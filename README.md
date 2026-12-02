@@ -66,7 +66,7 @@ each decision and why you made it; it becomes the methods and limitations of you
 Turn `smoke`, `ht` and `low` into labelled factors. Make "no hypertension" the first level, so it
 becomes the reference group. Check your work with `nrow()` and a `table()` of the new `ht` column.
 
-Lesson to revisit: Module 1, lessons 3 and 4; Module 2, lesson 6.
+Lesson to revisit: Module 1, lessons 3 and 5; Module 2, lesson 8.
 
 **Checkpoint:** 189 births; 12 mothers with a history of hypertension.
 
@@ -75,7 +75,7 @@ Lesson to revisit: Module 1, lessons 3 and 4; Module 2, lesson 6.
 Summarise birth weight by hypertension: n, mean, SD, median. Plot the two groups with every baby
 shown as a point.
 
-Lesson to revisit: Module 1, lesson 5; Module 2, lesson 1.
+Lesson to revisit: Module 1, lesson 6; Module 2, lesson 1.
 
 **Checkpoint:** babies of mothers with hypertension weigh about 2,537 g on average, against about
 2,972 g; with only 12 in one group, the points matter more than the means.
@@ -95,7 +95,7 @@ so wide.
 Make the two-by-two table of `ht` against `low`, with row percentages. Use Fisher's exact test, and
 say why it suits these counts.
 
-Lesson to revisit: Module 2, lesson 3.
+Lesson to revisit: Module 2, lesson 4.
 
 **Checkpoint:** 7 of 12 babies (58%) of mothers with hypertension had low birth weight, against 52 of
 177 (29%); Fisher's p is about 0.05.
@@ -105,7 +105,7 @@ Lesson to revisit: Module 2, lesson 3.
 Fit `lm(bwt ~ ht + smoke + lwt)` and a logistic regression for `low` with the same factors. Report
 each effect with its confidence interval, and check the diagnostic plots.
 
-Lesson to revisit: Module 2, lessons 3 and 4.
+Lesson to revisit: Module 2, lessons 4 and 5.
 
 **Checkpoint:** after adjustment, hypertension is linked to a drop of about 586 g (95% CI about 165
 to 1,008 g; p ≈ 0.007), larger and clearer than in task 3. Mothers with hypertension were heavier on
@@ -117,7 +117,7 @@ unadjusted comparison hid part of the effect.
 Write a short Quarto report with inline numbers: methods, results, one figure, limitations. State how
 many babies per group a study would need to detect a 300 g difference with 80% power.
 
-Lesson to revisit: Module 2, lessons 5 and 6.
+Lesson to revisit: Module 2, lessons 7 and 8.
 
 **Checkpoint:** your limitations mention the small hypertension group, one centre in 1986, and that
 this is an association, not proof of cause.
